@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Selenium Test Suite" parallel="false" thread-count="1">
+    
+    <!-- Login Tests with Page Object Model -->
+    <test name="Login Tests">
+        <classes>
+            <class name="com.selenium.tests.LoginTest">
+                <methods>
+                    <include name="testLoginPageElements"/>
+                    <include name="testLoginWithInvalidCredentials"/>
+                    <include name="testRahulShettyAcademyLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Sample Web Tests -->
+    <test name="Sample Web Tests">
+        <classes>
+            <class name="com.selenium.tests.SampleWebTest">
+                <methods>
+                    <include name="testPageURL"/>
+                    <include name="testPageElement"/>
+                    <include name="testPageTitle"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
+
